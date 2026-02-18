@@ -1,0 +1,111 @@
+/* Page background */
+.menu-wrapper {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #eaf6ff, #cfe9ff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+/* Main card (desktop width) */
+.menu-container {
+  width: 100%;
+  max-width: 1100px;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 30px 40px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+/* Header */
+.menu-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.menu-logo {
+  width: 55px;
+}
+
+.menu-header h1 {
+  font-size: 28px;
+  color: #1f3c88;
+}
+
+/* Tabs */
+.menu-tabs {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.menu-tabs button {
+  padding: 10px 18px;
+  border-radius: 10px;
+  border: none;
+  background: #eaf3ff;
+  color: #1f3c88;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.menu-tabs .active {
+  background: #1f3c88;
+  color: white;
+}
+
+/* Table */
+.menu-table {
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #e0e0e0;
+}
+
+.menu-row {
+  display: grid;
+  grid-template-columns: 3fr 1fr 1.5fr 1fr;
+  align-items: center;
+  padding: 16px 20px;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.menu-row.header {
+  background: #f4f9ff;
+  font-weight: bold;
+  color: #1f3c88;
+}
+
+.menu-row:last-child {
+  border-bottom: none;
+}
+
+.menu-row button {
+  padding: 6px 14px;
+  border-radius: 8px;
+  border: 1px solid #1f3c88;
+  background: white;
+  color: #1f3c88;
+  cursor: pointer;
+}
+
+/* Status colors */
+.available {
+  color: #2e7d32;
+  font-weight: 600;
+}
+
+.out {
+  color: #d32f2f;
+  font-weight: 600;
+}
+
+/* Desktop responsiveness */
+@media (max-width: 900px) {
+  .menu-row {
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+  }
+}

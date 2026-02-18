@@ -1,0 +1,212 @@
+.home-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  background: linear-gradient(135deg, #b9dcff, #eef6ff);
+}
+
+/* ================= CARD ================= */
+
+.home-card {
+  width: 100%;
+  max-width: 1100px;
+  background: #fff;
+  border-radius: 25px;
+  padding: 25px;
+  margin: 30px auto;
+  position: relative;
+}
+
+/* ================= HEADER ================= */
+
+.home-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.home-header-left {
+  text-align: center;
+}
+
+.home-header img {
+  width: 90px;
+}
+
+.home-header h3 {
+  margin-top: 8px;
+  color: #1f3c88;
+}
+
+/* Cart icon (desktop) */
+.cart-icon {
+  position: absolute;
+  right: 20px;
+  top: 10px;
+  font-size: 26px;
+  text-decoration: none;
+}
+
+.cart-count {
+  position: absolute;
+  top: -8px;
+  right: -10px;
+  background: red;
+  color: white;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 50%;
+}
+
+/* ================= SEARCH ================= */
+
+.search-box input {
+  width: 100%;
+  padding: 14px;
+  border-radius: 14px;
+  border: none;
+  background: #f2f7ff;
+  margin: 25px 0;
+  font-size: 15px;
+}
+
+/* ================= CATEGORY FILTERS ================= */
+
+.category-filters {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  margin-bottom: 30px;
+}
+
+.category-filters button {
+  padding: 10px 18px;
+  border-radius: 20px;
+  border: none;
+  background: #f0f4ff;
+  color: #1f3c88;
+  font-size: 14px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.category-filters button.active {
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  color: white;
+}
+
+/* ================= SECTION ================= */
+
+section {
+  margin-bottom: 20px;
+}
+
+.section-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.section-title span {
+  color: #2f80ed;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* ================= FOOD CARD ================= */
+.food-card {
+  display: flex;
+  align-items: center;          /* aligns everything vertically */
+  justify-content: space-between;
+  gap: 15px;
+  background: #f8fbff;
+  padding: 14px 18px;
+  border-radius: 18px;
+  margin-bottom: 15px;
+}
+.food-card img {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 20px;  
+}
+
+
+
+
+
+.food-info {
+  flex: 1;
+}
+
+.food-info h5 {
+  margin: 0;
+  font-size: 16px;
+   color: #1f3c88;
+}
+
+.food-info p {
+  font-size: 13px;
+  color: gray;
+  margin: 4px 0;
+}
+
+/* Order button */
+.order-btn {
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  border: none;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 22px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s;
+  white-space: nowrap;
+}
+
+.order-btn:hover {
+  opacity: 0.9;
+}
+
+/* ================= DESKTOP GRID ================= */
+
+@media (min-width: 1024px) {
+  .desktop-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+}
+
+/* ================= MOBILE ================= */
+
+.mobile-cart-btn {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .cart-icon {
+    display: none;
+  }
+
+  .mobile-cart-btn {
+    display: block;
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #4a90e2;
+    color: white;
+    padding: 14px 30px;
+    border-radius: 30px;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+  }
+}

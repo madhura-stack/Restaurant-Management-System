@@ -1,0 +1,144 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.login-wrapper {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #b9dcff, #eaf4ff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-card {
+  width: 360px;
+  background: white;
+  padding: 30px 26px;
+  border-radius: 28px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.login-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+.login-header.column {
+  flex-direction: column; 
+}
+
+.login-logo {
+  width: 100px;
+   margin-bottom: 10px;
+}
+
+.login-header h2 {
+  color: #2b4c7e;
+  font-size: 26px;
+   margin: 0;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  font-size: 14px;
+  color: #2b4c7e;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.input-box {
+  display: flex;
+  align-items: center;
+  background: #f4f9ff;
+  border-radius: 12px;
+  padding: 8px;
+}
+
+.input-box input {
+  border: none;
+  outline: none;
+  background: transparent;
+  flex: 1;
+  font-size: 14px;
+  margin-left: 8px;
+}
+
+.icon {
+  font-size: 16px;
+}
+
+.eye {
+  cursor: pointer;
+}
+
+.forgot {
+  text-align: right;
+  font-size: 13px;
+  color: #3a8ef6;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 22px;
+  background: linear-gradient(90deg, #5aa9ff, #1f7cff);
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.signup {
+  text-align: center;
+  font-size: 14px;
+  margin-top: 20px;
+  color: #777;
+}
+
+.signup span {
+  color: #1f7cff;
+  cursor: pointer;
+  font-weight: 500;
+}
+.login-title {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+
+label {
+  font-size: 14px;
+  color: #2b4c7e;
+  margin-bottom: 6px;
+  display: block;
+  text-align: left;   /* 👈 force left alignment */
+}
+/* ================= REGISTER PAGE FIX ================= */
+
+.register-page .login-card {
+  padding: 22px;
+}
+
+.register-page .form-group {
+  margin-bottom: 12px;
+}
+
+.register-page input {
+  padding: 10px;
+}
+
+/* Keep it centered even when taller */
+.register-page {
+  align-items: center;
+}
